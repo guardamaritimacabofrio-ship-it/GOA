@@ -1,0 +1,19 @@
+SiSGOA - PÁGINA INICIAL (mesma estrutura do SiSGMA, em verde)
+
+ARQUIVOS (envie para a raiz do repositório, mantendo a pasta icons):
+  index.html, sw.js, manifest.webmanifest
+  icons/  (brasões e ícones do atalho)
+
+PUBLICAR NO GITHUB (GitHub Pages)
+1. Crie um repositório novo (ex.: sisgoa), "Public".
+2. Arraste o conteúdo descompactado (index.html, sw.js, manifest.webmanifest e a pasta icons) e faça o Commit.
+3. Settings > Pages > "Deploy from a branch" > branch main, pasta "/ (root)" > Save.
+4. Em 1 a 2 minutos o endereço sai no topo da tela:
+   https://SEU-USUARIO.github.io/NOME-DO-REPOSITORIO/
+5. No celular: abra o endereço e use "Instalar o SiSGOA" (ou menu do navegador > Adicionar à tela inicial).
+
+TROCAR O LINK DO BOTÃO
+Abra index.html no GitHub (lápis), vá em "LINKS DOS SISTEMAS" e troque só o endereço entre aspas.
+
+SE JÁ INSTALOU E ATUALIZOU OS ARQUIVOS
+Em sw.js, troque 'sisgoa-v1' por 'sisgoa-v2' (e assim por diante) para os celulares pegarem a versão nova.
